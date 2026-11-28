@@ -1,6 +1,6 @@
 # absol-tanggamus-backend
 
-Backend for the Tanggamus attendance (absensi) system, built with **NestJS**. The existing README carries the default NestJS framework docs; this PR replaces the boilerplate with project specific documentation.
+Backend for the Tanggamus attendance (absensi) system, built with **NestJS** (TypeScript).
 
 ## Tech Stack
 
