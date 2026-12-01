@@ -31,6 +31,8 @@ export class UserController {
     return await this.userService.findAll();
   }
 
+  @Roles('ADMIN')
+  @UseGuards(JwtAuthGuard, RoleGuard)
   @Delete('hapus-user/:id')
   async deleteUser(@Param('id') id: string): Promise<UserEntity[]> {
     return await this.userService.delete(id);
